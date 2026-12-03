@@ -16,8 +16,8 @@ function command_status --on-event fish_postexec
     set stat $status
     echo -e ""
     if test "$stat" = 0
-        echo -s "Command" (set_color $GREEN) " finished " (set_color $WHITE) "with status code " (set_color $GRAY) $stat (set_color $WHITE) " at " (date +'%A %d %B %Y %T')
+        echo -s "Command" (set_color $GREEN) " finished " (set_color $WHITE) "with status code " (set_color $GRAY) $stat (set_color $WHITE) " running for " (set_color $GRAY) $CMD_DURATION "ms" (set_color $WHITE) " at " (date +'%A %d %B %Y %T')
     else
-        echo -s "Command" (set_color $RED) " failed " (set_color $WHITE) "with status code " (set_color $GRAY) $stat (set_color $WHITE) " at " (date +'%A %d %B %Y %T')
+        echo -s "Command" (set_color $RED) " failed " (set_color $WHITE) "with status code " (set_color $GRAY) $stat (set_color $WHITE) " running for " (set_color $GRAY) $CMD_DURATION "ms" (set_color $WHITE) " at " (date +'%A %d %B %Y %T')
     end
 end
