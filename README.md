@@ -6,7 +6,7 @@ This is my personal configuration for Arch Linux
 
 ## Required packages
 ```
-pacman -Syu git base-devel hyprland swaybg hyprpicker btop alacritty fastfetch fish neovim alsa-utils firefox zathura-pdf-poppler zathura unzip texlive manuals grim slurp wl-clipboard xdg-desktop-portal-hyprland 
+pacman -Syu git base-devel hyprland swaybg hyprpicker btop alacritty fastfetch fish neovim alsa-utils firefox zathura-pdf-poppler zathura unzip texlive manuals grim slurp wl-clipboard xdg-desktop-portal-hyprland fuzzel
 ```
 Install [paru](https://github.com/Morganamilo/paru)
 ```
@@ -28,6 +28,7 @@ git clone --depth 1 https://github.com/wbthomason/packer.nvim\
 ```
 SUPER + T = Alacritty running Fish
 SUPER + F = Firefox running Arkenfox
+SUPER + X = Fuzzel app launcher
 SUPER + P = Switch between floating and tiled mode for focused window
 SUPER + J = Switch between top/down and left/right splitting in tiled mode
 SUPER + Q = Close focused window
